@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Special+Elite&display=swap');
+
+body {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+    font-family: "Special Elite", monospace;
+    text-align: center;
+}
+
+a {
+    color: #89b4fa;
+    line-height: 1.8;
+    text-decoration: underline;
+    font-weight: normal;
+}
+
+h1 {
+    text-align: center;
+    font-size: 42px;
+    letter-spacing: 4px;
+    color: #f5c2e7;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+p {
+    text-align: left;
+}
+
+ul {
+    text-align: left;
+}
+
+dl {
+    text-align: left;
+}
