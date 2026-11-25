@@ -10,7 +10,7 @@ body {
 a {
     color: #89b4fa;
     line-height: 1.8;
-    text-decoration: underline;
+    text-decoration: none;
     font-weight: normal;
 }
 
@@ -33,4 +33,16 @@ ul {
 
 dl {
     text-align: left;
+}
+
+.html{
+    background-color: darkblue;
+    padding: 6px;
+    border-radius: 10px;  
+}
+
+.css{
+    background-color: rgb(70, 70, 255);
+    padding: 6px;
+    border-radius: 10px;  
 }
