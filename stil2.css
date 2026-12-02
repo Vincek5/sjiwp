@@ -7,13 +7,6 @@ body {
     text-align: center;
 }
 
-a {
-    color: #89b4fa;
-    line-height: 1.8;
-    text-decoration: none;
-    font-weight: normal;
-}
-
 h1 {
     text-align: center;
     font-size: 42px;
@@ -45,4 +38,11 @@ dl {
     background-color: rgb(70, 70, 255);
     padding: 6px;
     border-radius: 10px;  
+}
+
+h4 a{
+    color: #89b4fa;
+    line-height: 1.8;
+    text-decoration: none;
+    font-weight: normal;
 }
