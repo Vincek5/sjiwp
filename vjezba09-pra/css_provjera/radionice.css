@@ -14,7 +14,7 @@ header {
     background-color: #2a9d8f;
     color: white;
     text-align: center;
-    padding: 30px 20px; /*"POPRAVAK: Umjesto margin ide padding"*/
+    padding: 30px 20px; /*"POPRAVAK 1: Umjesto margin ide padding"*/
 }
 
 header h1 {
@@ -22,13 +22,13 @@ header h1 {
     font-size: 38px;
 }
 
-.podnaslov { /*"POPRAVAK: Falila je točka iza podnaslov"*/
+.podnaslov { /*"POPRAVAK 2: Falila je točka iza podnaslov"*/
     margin: 5px 0 0;
     font-style: italic;
 }
 
 nav {
-    background-color: #264653; /*"POPRAVAK: Falio je # kod background-color pa nije prepoznavalo boju"*/
+    background-color: #264653; /*"POPRAVAK 4: Falio je # kod background-color pa nije prepoznavalo boju"*/
     color: white;
     text-align: center;
     padding: 10px;
@@ -38,7 +38,7 @@ nav p {
     margin: 0;
 }
 
-nav a { /*"POPRAVAK: Ovdje ne treba znak >"*/
+nav a { /*"POPRAVAK 3: Ovdje ne treba znak >"*/
     color: white;
     font-weight: bold;
     text-decoration: none;
@@ -46,16 +46,16 @@ nav a { /*"POPRAVAK: Ovdje ne treba znak >"*/
 
 main { 
     max-width: 700px;
-    margin: 30px auto; /*"POPRAVAK: Umjesto nula treba biti auto"*/
+    margin: 30px auto; /*"POPRAVAK 5: Umjesto nula treba biti auto"*/
     padding: 0 20px;
 }
 
-h2 h3 {
+h2,h3 { /*"POPRAVAK: Falio je zarez između h2 i h3"*/
     font-family: Georgia, serif;
     color: #264653;
 }
 
-.obavijest {
+#obavijest { /*"POPRAVAK: Umjesto . iza obavijest ide # zato što je id"*/
     background-color: #ffe8a3;
     border: 2px solid #e9b949;
     padding: 10px 20px;
@@ -69,7 +69,7 @@ article {
     border-left: 6px solid #e9c46a;
     border-radius: 10px;
     padding: 15px 25px;
-    padding-bottom: 20px;
+    margin-bottom: 20px; /*"POPRAVAK: Umjesto padding treba biti margin"*/
 }
 
 .termin {
@@ -81,7 +81,7 @@ article {
     background-color: #2a9d8f;
     color: white;
     font-weight: bold;
-    padding: 12px 3px;
+    padding: 3px 13px; /*"POPRAVAK: Promjenio sam vrijednosti u paddingu"*/
     border-radius: 20px;
 }
 
@@ -90,7 +90,7 @@ article {
     text-decoration: line-through;
 }
 
-a[target="blank"] {
+a[target="_blank"] { /*"POPRAVAK: Falio je znak _ iza blank"*/
     color: #e76f51;
     font-weight: bold;
 }
