@@ -14,7 +14,7 @@ header {
     background-color: #2a9d8f;
     color: white;
     text-align: center;
-    padding: 30px 20px; /*"POPRAVAK 1: Umjesto margin ide padding"*/
+    padding: 30px 20px; /*"POPRAVAK: Umjesto margin ide padding"*/
 }
 
 header h1 {
@@ -22,13 +22,13 @@ header h1 {
     font-size: 38px;
 }
 
-.podnaslov { /*"POPRAVAK 2: Falila je točka iza podnaslov"*/
+.podnaslov { /*"POPRAVAK: Falila je točka iza podnaslov"*/
     margin: 5px 0 0;
     font-style: italic;
 }
 
 nav {
-    background-color: #264653; /*"POPRAVAK 4: Falio je # kod background-color pa nije prepoznavalo boju"*/
+    background-color: #264653; /*"POPRAVAK: Falio je # kod background-color pa nije prepoznavalo boju"*/
     color: white;
     text-align: center;
     padding: 10px;
@@ -38,7 +38,7 @@ nav p {
     margin: 0;
 }
 
-nav a { /*"POPRAVAK 3: Ovdje ne treba znak >"*/
+nav a { /*"POPRAVAK: Ovdje ne treba znak >"*/
     color: white;
     font-weight: bold;
     text-decoration: none;
@@ -46,7 +46,7 @@ nav a { /*"POPRAVAK 3: Ovdje ne treba znak >"*/
 
 main { 
     max-width: 700px;
-    margin: 30px auto; /*"POPRAVAK 5: Umjesto nula treba biti auto"*/
+    margin: 30px auto; /*"POPRAVAK: Umjesto nula treba biti auto"*/
     padding: 0 20px;
 }
 
@@ -104,4 +104,14 @@ footer {
 
 footer a {
     color: #2a9d8f;
+}
+
+article h3{
+    color: #e76f51;
+    margin-bottom: 10px;
+}
+
+section > p{
+    border-left: 4px solid #2a9d8f;
+    padding-left: 12px;
 }
